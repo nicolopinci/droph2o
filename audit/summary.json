@@ -1,0 +1,15 @@
+{
+  "original_records": 1105,
+  "original_families": 377,
+  "playable_records": 318,
+  "playable_families": 107,
+  "corrected_records": 125,
+  "playable_by_language": {
+    "en": 104,
+    "it": 104,
+    "pt": 11,
+    "es": 99
+  },
+  "archive_only_records": 787,
+  "date": "2026-12-01"
+}
